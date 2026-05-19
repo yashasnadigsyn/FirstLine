@@ -1,0 +1,44 @@
+[
+  {
+    "category": "faq",
+    "title": "What's included in the monthly rent?",
+    "content": "The monthly rent includes your room accommodation, utilities (water and electricity), high-speed Wi-Fi, daily housekeeping, and laundry service. For most room types, home-style meals (breakfast, lunch, and dinner) are also included. The Studio Apartment does not include meals but comes with a private kitchenette. Security deposit is a one-time payment equivalent to one month's rent, refundable when you vacate with proper notice.",
+    "metadata": {"keywords": ["rent", "included", "meals", "utilities", "wifi", "housekeeping"]}
+  },
+  {
+    "category": "faq",
+    "title": "What are the meal timings and menu options?",
+    "content": "Meals are served at fixed timings: Breakfast 7:30-9:30 AM, Lunch 12:30-2:30 PM, Dinner 7:30-9:30 PM. Our rotating menu includes North Indian, South Indian, and continental options. Vegetarian and non-vegetarian options are available. Special dietary requirements ( Jain, vegan, gluten-free) can be accommodated with 48 hours advance notice. Weekend menus feature special items.",
+    "metadata": {"keywords": ["meals", "timings", "menu", "food", "breakfast", "lunch", "dinner"]}
+  },
+  {
+    "category": "faq",
+    "title": "What is the visitor policy?",
+    "content": "Visitors are allowed between 9:00 AM and 8:00 PM on all days. All visitors must register at the reception and provide a valid ID. Overnight guests are not permitted without prior written approval from the property manager. Each tenant is allowed a maximum of 2 visitors at a time. Visitors are not permitted in bedrooms; meetings must take place in common areas or visitor lounges.",
+    "metadata": {"keywords": ["visitors", "guests", "policy", "hours", "overnight"]}
+  },
+  {
+    "category": "faq",
+    "title": "What is the notice period for vacating?",
+    "content": "A minimum notice period of 30 days is required for vacating. Notice must be given in writing to the property manager. The security deposit will be refunded within 15 working days after vacating, subject to room inspection for damages beyond normal wear and tear. If notice is not given, one month's rent will be deducted from the security deposit.",
+    "metadata": {"keywords": ["notice period", "vacating", "security deposit", "refund"]}
+  },
+  {
+    "category": "faq",
+    "title": "What is the Wi-Fi speed and availability?",
+    "content": "All StayNest properties offer high-speed Wi-Fi with speeds up to 100 Mbps. Each room has dedicated bandwidth allocation. Wi-Fi is available 24/7 with 99% uptime guarantee. For connectivity issues, you can raise a maintenance request through our chat support or the TMS app, and our technical team will resolve it within 4 hours during business hours.",
+    "metadata": {"keywords": ["wifi", "internet", "speed", "bandwidth", "connectivity"]}
+  },
+  {
+    "category": "faq",
+    "title": "How does the laundry service work?",
+    "content": "Laundry service is available 6 days a week (Monday-Saturday). Collect your dirty clothes in the provided laundry bag and drop it at the designated collection point by 9:00 AM. Clothes are typically returned the same evening or by next morning. Each tenant gets 10 kg of laundry included per week. Dry cleaning and ironing are available at additional cost.",
+    "metadata": {"keywords": ["laundry", "washing", "clothes", "service", "schedule"]}
+  },
+  {
+    "category": "faq",
+    "title": "How do I raise a maintenance request?",
+    "content": "You can raise a maintenance request through multiple channels: 1) Use the chat widget on the StayNest website and type 'maintenance request', 2) Log into the tenant portal and submit a ticket, 3) Call the property manager directly. For urgent issues (water leakage, electrical faults, AC not working), we aim to respond within 2 hours. For non-urgent issues, the response time is within 24 hours.",
+    "metadata": {"keywords": ["maintenance", "repair", "request", "ticket", "urgent"]}
+  }
+]

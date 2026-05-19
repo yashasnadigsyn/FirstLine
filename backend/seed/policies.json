@@ -1,0 +1,32 @@
+[
+  {
+    "category": "policy",
+    "title": "Booking & Cancellation Policy",
+    "content": "To book a room at StayNest, submit an enquiry through our website or visit the property for a tour. A booking is confirmed upon payment of the security deposit (equivalent to one month's rent) and first month's rent. Cancellation before check-in: Full refund of security deposit minus a ₹1,000 processing fee. Cancellation after check-in: One month's rent is deducted from the security deposit. Refunds are processed within 15 working days. Room changes are permitted once during the first 15 days of occupancy, subject to availability.",
+    "metadata": {"section": "booking", "effective_date": "2024-01-01"}
+  },
+  {
+    "category": "policy",
+    "title": "Food Quality & Meal Plan",
+    "content": "StayNest provides three home-style meals per day (breakfast, lunch, dinner) included in the monthly rent for most room types. Meal timings: Breakfast 7:30-9:30 AM, Lunch 12:30-2:30 PM, Dinner 7:30-9:30 PM. Menu rotates weekly with North Indian, South Indian, and continental options. Both vegetarian and non-vegetarian meals are available. Special dietary accommodations (Jain, vegan, gluten-free) require 48 hours advance notice. Food quality complaints should be reported immediately to the kitchen manager or through the chat support. Repeated complaints may result in menu changes or partial meal fee adjustments.",
+    "metadata": {"section": "food", "effective_date": "2024-01-01"}
+  },
+  {
+    "category": "policy",
+    "title": "Maintenance & Repair Process",
+    "content": "Tenants can raise maintenance requests through the chat widget, tenant portal, or by calling the property manager. Request categories: urgent (water leakage, electrical faults, AC not working, security issues) and non-urgent (furniture repair, paint touch-up, appliance servicing). Urgent requests: Response within 2 hours, resolution within 24 hours. Non-urgent requests: Response within 24 hours, resolution within 72 hours. Emergency repairs (after 10 PM): Contact the night duty manager. Tenants are liable for damages caused by negligence or misuse.",
+    "metadata": {"section": "maintenance", "effective_date": "2024-01-01"}
+  },
+  {
+    "category": "policy",
+    "title": "Visitor & Guest Policy",
+    "content": "Visitor hours: 9:00 AM to 8:00 PM daily. All visitors must register at reception with a valid ID. Maximum 2 visitors per tenant at any time. Visitors are restricted to common areas and visitor lounges; bedrooms are off-limits. Overnight guests are not permitted without prior written approval from the property manager (requires 7 days notice and a guest fee of ₹500/night). Repeat violations of visitor policy may result in warnings or termination of tenancy. The property reserves the right to deny entry to any visitor for security reasons.",
+    "metadata": {"section": "visitors", "effective_date": "2024-01-01"}
+  },
+  {
+    "category": "policy",
+    "title": "Rent Payment & Late Fees",
+    "content": "Rent is due on the 1st of every month. Accepted payment methods: UPI, bank transfer, credit/debit cards, and cash (at reception only). A grace period of 5 days is provided (until the 5th of the month). Late fee: ₹100 per day from the 6th onwards. If rent remains unpaid by the 15th, a formal notice is issued. Unpaid rent beyond the 20th may result in suspension of amenities and possible eviction. Security deposit cannot be used to offset rent without management approval. Rent receipts are issued within 3 working days of payment.",
+    "metadata": {"section": "payment", "effective_date": "2024-01-01"}
+  }
+]

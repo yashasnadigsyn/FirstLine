@@ -1,0 +1,80 @@
+[
+  {
+    "category": "property",
+    "title": "StayNest Platform Overview",
+    "content": "StayNest is a premium PG accommodation platform offering comfortable rooms with food, Wi-Fi, and housekeeping in Bengaluru. We manage multiple properties across prime locations including Koramangala, Indiranagar, Yelahanka, Hebbal, Marathahalli, and Bellandur. All rooms are fully furnished with modern amenities. Our platform handles everything from room booking to maintenance requests, ensuring a hassle-free living experience for working professionals and students.",
+    "metadata": {"property": "all", "keywords": ["overview", "platform", "staynest", "bengaluru"]}
+  },
+  {
+    "category": "property",
+    "title": "StayNest Koramangala Property Details",
+    "content": "StayNest Koramangala is located at #42, 4th Cross Road, Koramangala 5th Block, Bengaluru, Karnataka 560095. This property offers three room types: Koramangala Single Room (₹12,000/month, 1 occupant, 140 sqft, furnished, meals included), Koramangala Double Sharing (₹18,000/month, 2 occupants, 200 sqft, furnished, meals included), and Koramangala Triple Sharing (₹8,000/month, 3-sharing, 220 sqft, semi-furnished, meals included). Amenities include Wi-Fi, AC (except triple sharing), meals, laundry, and housekeeping. Parking is not available at this property.",
+    "metadata": {"property": "StayNest Koramangala", "keywords": ["koramangala", "property", "rooms", "amenities"]}
+  },
+  {
+    "category": "property",
+    "title": "StayNest Indiranagar Property Details",
+    "content": "StayNest Indiranagar is located at #18, 100 Feet Road, Indiranagar, Bengaluru, Karnataka 560038. This property offers three room types: Indiranagar Single Room (₹14,000/month, 1 occupant, 130 sqft, furnished, meals included, parking available), Indiranagar Double Sharing (₹20,000/month, 2 occupants, 190 sqft, furnished, meals included, parking available), and Indiranagar Triple Sharing (₹10,000/month, 3-sharing, 210 sqft, furnished, meals included, parking available). All rooms have Wi-Fi, AC, laundry, and housekeeping.",
+    "metadata": {"property": "StayNest Indiranagar", "keywords": ["indiranagar", "property", "rooms", "amenities"]}
+  },
+  {
+    "category": "property",
+    "title": "StayNest Yelahanka Property Details",
+    "content": "StayNest Yelahanka is located at #7, Airport Road, Yelahanka New Town, Bengaluru, Karnataka 560064. This property offers three room types: Yelahanka Single Room (₹10,000/month, 1 occupant, 120 sqft, furnished, meals included), Yelahanka Double Sharing (₹15,000/month, 2 occupants, 180 sqft, furnished, meals included), and Yelahanka Triple Sharing (₹7,000/month, 3-sharing, 200 sqft, semi-furnished, meals included). Amenities include Wi-Fi, AC (except triple sharing), meals, laundry, and housekeeping. Parking is not available. Ideal for aviation professionals and students.",
+    "metadata": {"property": "StayNest Yelahanka", "keywords": ["yelahanka", "property", "rooms", "amenities", "airport"]}
+  },
+  {
+    "category": "property",
+    "title": "StayNest Hebbal Property Details",
+    "content": "StayNest Hebbal is located at #25, Bellary Road, Hebbal, Bengaluru, Karnataka 560024. This property offers three room types: Hebbal Single Room (₹13,000/month, 1 occupant, 135 sqft, furnished, meals included, parking available), Hebbal Double Sharing (₹19,000/month, 2 occupants, 195 sqft, furnished, meals included, parking available), and Hebbal Triple Sharing (₹9,000/month, 3-sharing, 215 sqft, furnished, meals included, parking available). All rooms have Wi-Fi, AC, laundry, and housekeeping. Close to Manyata Tech Park and Hebbal lake.",
+    "metadata": {"property": "StayNest Hebbal", "keywords": ["hebbal", "property", "rooms", "amenities", "manyata"]}
+  },
+  {
+    "category": "property",
+    "title": "StayNest Marathahalli Property Details",
+    "content": "StayNest Marathahalli is located at #56, Outer Ring Road, Marathahalli, Bengaluru, Karnataka 560037. This property offers three room types: Marathahalli Single Room (₹11,000/month, 1 occupant, 125 sqft, furnished, meals included), Marathahalli Double Sharing (₹16,000/month, 2 occupants, 185 sqft, furnished, meals included), and Marathahalli Triple Sharing (₹7,500/month, 3-sharing, 205 sqft, semi-furnished, meals included). Amenities include Wi-Fi, AC (except triple sharing), meals, laundry, and housekeeping. Parking is not available. Well-connected to Whitefield and Electronic City.",
+    "metadata": {"property": "StayNest Marathahalli", "keywords": ["marathahalli", "property", "rooms", "amenities", "orr"]}
+  },
+  {
+    "category": "property",
+    "title": "StayNest Bellandur Property Details",
+    "content": "StayNest Bellandur is located at #33, Sarjapur Road, Bellandur, Bengaluru, Karnataka 560103. This property offers three room types: Bellandur Single Room (₹12,500/month, 1 occupant, 128 sqft, furnished, meals included, parking available), Bellandur Double Sharing (₹17,500/month, 2 occupants, 188 sqft, furnished, meals included, parking available), and Bellandur Triple Sharing (₹8,500/month, 3-sharing, 208 sqft, furnished, meals included, parking available). All rooms have Wi-Fi, AC, laundry, and housekeeping. Close to RMZ Ecoworld and major tech parks.",
+    "metadata": {"property": "StayNest Bellandur", "keywords": ["bellandur", "property", "rooms", "amenities", "sarjapur"]}
+  },
+  {
+    "category": "property",
+    "title": "Single Occupancy Rooms Across Properties",
+    "content": "StayNest offers single occupancy rooms across all six properties in Bengaluru. Koramangala Single Room is priced at ₹12,000/month (140 sqft). Indiranagar Single Room at ₹14,000/month (130 sqft). Yelahanka Single Room at ₹10,000/month (120 sqft). Hebbal Single Room at ₹13,000/month (135 sqft). Marathahalli Single Room at ₹11,000/month (125 sqft). Bellandur Single Room at ₹12,500/month (128 sqft). All single rooms are fully furnished with Wi-Fi, meals, laundry, and housekeeping. Parking is available at Indiranagar, Hebbal, and Bellandur properties.",
+    "metadata": {"property": "all", "keywords": ["single room", "single occupancy", "private room", "rent"]}
+  },
+  {
+    "category": "property",
+    "title": "Double Sharing Rooms Across Properties",
+    "content": "StayNest offers double sharing rooms across all six properties. Koramangala Double Sharing at ₹18,000/month (200 sqft). Indiranagar Double Sharing at ₹20,000/month (190 sqft). Yelahanka Double Sharing at ₹15,000/month (180 sqft). Hebbal Double Sharing at ₹19,000/month (195 sqft). Marathahalli Double Sharing at ₹16,000/month (185 sqft). Bellandur Double Sharing at ₹17,500/month (188 sqft). All double sharing rooms are fully furnished with two single beds, shared wardrobe, Wi-Fi, AC, meals, laundry, and housekeeping. Parking available at Indiranagar, Hebbal, and Bellandur.",
+    "metadata": {"property": "all", "keywords": ["double sharing", "two sharing", "shared room", "rent"]}
+  },
+  {
+    "category": "property",
+    "title": "Triple Sharing Rooms Across Properties",
+    "content": "StayNest offers triple sharing rooms across all six properties. Koramangala Triple Sharing at ₹8,000/month (220 sqft, semi-furnished, no AC). Indiranagar Triple Sharing at ₹10,000/month (210 sqft, fully furnished). Yelahanka Triple Sharing at ₹7,000/month (200 sqft, semi-furnished, no AC). Hebbal Triple Sharing at ₹9,000/month (215 sqft, fully furnished). Marathahalli Triple Sharing at ₹7,500/month (205 sqft, semi-furnished, no AC). Bellandur Triple Sharing at ₹8,500/month (208 sqft, fully furnished). All include Wi-Fi, meals, laundry, and housekeeping. Triple sharing is the most budget-friendly option.",
+    "metadata": {"property": "all", "keywords": ["triple sharing", "three sharing", "budget room", "rent"]}
+  },
+  {
+    "category": "property",
+    "title": "Amenities Details - Wi-Fi and Connectivity",
+    "content": "All StayNest properties provide high-speed Wi-Fi with speeds up to 100 Mbps. Each room has dedicated bandwidth and the common areas have additional coverage. Wi-Fi is available 24/7 and is included in the monthly rent. For any connectivity issues, tenants can raise a maintenance request through the chat widget or the TMS app.",
+    "metadata": {"property": "all", "keywords": ["wifi", "internet", "connectivity", "speed", "bandwidth"]}
+  },
+  {
+    "category": "property",
+    "title": "Amenities Details - Meals and Food Services",
+    "content": "StayNest provides home-style meals (breakfast, lunch, and dinner) included in the monthly rent for most room types. Meals are prepared in hygienic kitchens with rotating menus that include North Indian, South Indian, and continental options. Special dietary needs can be accommodated with prior notice. Meal timings: Breakfast 7:30-9:30 AM, Lunch 12:30-2:30 PM, Dinner 7:30-9:30 PM. All properties except Yelahanka triple sharing and Marathahalli triple sharing include full meals.",
+    "metadata": {"property": "all", "keywords": ["meals", "food", "breakfast", "lunch", "dinner", "menu", "dietary"]}
+  },
+  {
+    "category": "property",
+    "title": "Amenities Details - Housekeeping and Laundry",
+    "content": "Daily housekeeping is provided at all StayNest properties, including room cleaning, bed making, and bathroom sanitization. Laundry service is available 6 days a week (Monday-Saturday) with same-day or next-day turnaround. Each tenant receives a laundry bag. Dry cleaning is available at additional cost. Housekeeping staff follow strict hygiene protocols.",
+    "metadata": {"property": "all", "keywords": ["housekeeping", "cleaning", "laundry", "hygiene"]}
+  }
+]

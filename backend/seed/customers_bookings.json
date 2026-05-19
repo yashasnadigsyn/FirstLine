@@ -1,0 +1,308 @@
+[
+  {
+    "name": "Priya Sharma",
+    "email": "priya.sharma@example.com",
+    "phone": "+919876543210",
+    "bookings": [
+      {
+        "booking_number": "SN-2026-0001",
+        "status": "active",
+        "room_name": "Koramangala Single Room",
+        "monthly_rent": 12000.00,
+        "security_deposit": 12000.00,
+        "check_in_date": "2026-01-15",
+        "check_out_date": null
+      },
+      {
+        "booking_number": "SN-2026-0015",
+        "status": "completed",
+        "room_name": "Koramangala Double Sharing",
+        "monthly_rent": 18000.00,
+        "security_deposit": 18000.00,
+        "check_in_date": "2024-06-01",
+        "check_out_date": "2025-05-31"
+      }
+    ]
+  },
+  {
+    "name": "Rahul Patel",
+    "email": "rahul.patel@example.com",
+    "phone": "+919123456789",
+    "bookings": [
+      {
+        "booking_number": "SN-2026-0002",
+        "status": "active",
+        "room_name": "Indiranagar Single Room",
+        "monthly_rent": 14000.00,
+        "security_deposit": 14000.00,
+        "check_in_date": "2026-02-01",
+        "check_out_date": null
+      }
+    ]
+  },
+  {
+    "name": "Ananya Iyer",
+    "email": "ananya.iyer@example.com",
+    "phone": "+919876501234",
+    "bookings": [
+      {
+        "booking_number": "SN-2026-0003",
+        "status": "confirmed",
+        "room_name": "Bellandur Single Room",
+        "monthly_rent": 12500.00,
+        "security_deposit": 12500.00,
+        "check_in_date": "2026-05-01",
+        "check_out_date": null
+      }
+    ]
+  },
+  {
+    "name": "Vikram Deshmukh",
+    "email": "vikram.d@example.com",
+    "phone": "+917765432100",
+    "bookings": [
+      {
+        "booking_number": "SN-2026-0004",
+        "status": "active",
+        "room_name": "Hebbal Double Sharing",
+        "monthly_rent": 19000.00,
+        "security_deposit": 19000.00,
+        "check_in_date": "2025-08-10",
+        "check_out_date": null
+      },
+      {
+        "booking_number": "SN-2026-0008",
+        "status": "completed",
+        "room_name": "Koramangala Triple Sharing",
+        "monthly_rent": 8000.00,
+        "security_deposit": 8000.00,
+        "check_in_date": "2024-03-01",
+        "check_out_date": "2025-02-28"
+      }
+    ]
+  },
+  {
+    "name": "Meena Kumari",
+    "email": "meena.kumari@example.com",
+    "phone": "+918899776655",
+    "bookings": [
+      {
+        "booking_number": "SN-2026-0005",
+        "status": "active",
+        "room_name": "Yelahanka Single Room",
+        "monthly_rent": 10000.00,
+        "security_deposit": 10000.00,
+        "check_in_date": "2025-12-01",
+        "check_out_date": null
+      }
+    ]
+  },
+  {
+    "name": "Arjun Reddy",
+    "email": "arjun.reddy@example.com",
+    "phone": "+919900112233",
+    "bookings": [
+      {
+        "booking_number": "SN-2026-0006",
+        "status": "cancelled",
+        "room_name": "Marathahalli Double Sharing",
+        "monthly_rent": 16000.00,
+        "security_deposit": 16000.00,
+        "check_in_date": "2026-04-01",
+        "check_out_date": null
+      }
+    ]
+  },
+  {
+    "name": "Sneha Nair",
+    "email": "sneha.nair@example.com",
+    "phone": "+919445566778",
+    "bookings": [
+      {
+        "booking_number": "SN-2026-0007",
+        "status": "active",
+        "room_name": "Indiranagar Double Sharing",
+        "monthly_rent": 20000.00,
+        "security_deposit": 20000.00,
+        "check_in_date": "2025-09-01",
+        "check_out_date": null
+      }
+    ]
+  },
+  {
+    "name": "Deepak Joshi",
+    "email": "deepak.joshi@example.com",
+    "phone": "+918112233445",
+    "bookings": [
+      {
+        "booking_number": "SN-2026-0009",
+        "status": "active",
+        "room_name": "Bellandur Double Sharing",
+        "monthly_rent": 17500.00,
+        "security_deposit": 17500.00,
+        "check_in_date": "2025-10-15",
+        "check_out_date": null
+      }
+    ]
+  },
+  {
+    "name": "Kavita Singh",
+    "email": "kavita.singh@example.com",
+    "phone": "+919556677889",
+    "bookings": [
+      {
+        "booking_number": "SN-2026-0010",
+        "status": "completed",
+        "room_name": "Hebbal Triple Sharing",
+        "monthly_rent": 9000.00,
+        "security_deposit": 9000.00,
+        "check_in_date": "2024-01-01",
+        "check_out_date": "2024-12-31"
+      }
+    ]
+  },
+  {
+    "name": "Ravi Kumar",
+    "email": "ravi.kumar@example.com",
+    "phone": "+916667778899",
+    "bookings": [
+      {
+        "booking_number": "SN-2026-0011",
+        "status": "confirmed",
+        "room_name": "Marathahalli Single Room",
+        "monthly_rent": 11000.00,
+        "security_deposit": 11000.00,
+        "check_in_date": "2026-06-01",
+        "check_out_date": null
+      }
+    ]
+  },
+  {
+    "name": "Divya Menon",
+    "email": "divya.menon@example.com",
+    "phone": "+919988776655",
+    "bookings": [
+      {
+        "booking_number": "SN-2026-0012",
+        "status": "active",
+        "room_name": "Yelahanka Double Sharing",
+        "monthly_rent": 15000.00,
+        "security_deposit": 15000.00,
+        "check_in_date": "2025-11-01",
+        "check_out_date": null
+      }
+    ]
+  },
+  {
+    "name": "Suresh Babu",
+    "email": "suresh.babu@example.com",
+    "phone": "+919911223344",
+    "bookings": [
+      {
+        "booking_number": "SN-2026-0013",
+        "status": "confirmed",
+        "room_name": "Indiranagar Triple Sharing",
+        "monthly_rent": 10000.00,
+        "security_deposit": 10000.00,
+        "check_in_date": "2026-07-01",
+        "check_out_date": null
+      }
+    ]
+  },
+  {
+    "name": "Neha Gupta",
+    "email": "neha.gupta@example.com",
+    "phone": "+919922334455",
+    "bookings": [
+      {
+        "booking_number": "SN-2026-0014",
+        "status": "active",
+        "room_name": "Bellandur Triple Sharing",
+        "monthly_rent": 8500.00,
+        "security_deposit": 8500.00,
+        "check_in_date": "2025-07-01",
+        "check_out_date": null
+      }
+    ]
+  },
+  {
+    "name": "Karthik Rao",
+    "email": "karthik.rao@example.com",
+    "phone": "+919933445566",
+    "bookings": [
+      {
+        "booking_number": "SN-2026-0016",
+        "status": "completed",
+        "room_name": "Yelahanka Triple Sharing",
+        "monthly_rent": 7000.00,
+        "security_deposit": 7000.00,
+        "check_in_date": "2024-05-01",
+        "check_out_date": "2025-04-30"
+      }
+    ]
+  },
+  {
+    "name": "Pooja Verma",
+    "email": "pooja.verma@example.com",
+    "phone": "+919944556677",
+    "bookings": [
+      {
+        "booking_number": "SN-2026-0017",
+        "status": "active",
+        "room_name": "Marathahalli Triple Sharing",
+        "monthly_rent": 7500.00,
+        "security_deposit": 7500.00,
+        "check_in_date": "2025-08-01",
+        "check_out_date": null
+      }
+    ]
+  },
+  {
+    "name": "Amit Khanna",
+    "email": "amit.khanna@example.com",
+    "phone": "+919955667788",
+    "bookings": [
+      {
+        "booking_number": "SN-2026-0018",
+        "status": "cancelled",
+        "room_name": "Hebbal Single Room",
+        "monthly_rent": 13000.00,
+        "security_deposit": 13000.00,
+        "check_in_date": "2026-03-01",
+        "check_out_date": null
+      }
+    ]
+  },
+  {
+    "name": "Lakshmi Prasad",
+    "email": "lakshmi.prasad@example.com",
+    "phone": "+919966778899",
+    "bookings": [
+      {
+        "booking_number": "SN-2026-0019",
+        "status": "confirmed",
+        "room_name": "Yelahanka Single Room",
+        "monthly_rent": 10000.00,
+        "security_deposit": 10000.00,
+        "check_in_date": "2026-08-01",
+        "check_out_date": null
+      }
+    ]
+  },
+  {
+    "name": "Naveen Raj",
+    "email": "naveen.raj@example.com",
+    "phone": "+919977889900",
+    "bookings": [
+      {
+        "booking_number": "SN-2026-0020",
+        "status": "active",
+        "room_name": "Bellandur Single Room",
+        "monthly_rent": 12500.00,
+        "security_deposit": 12500.00,
+        "check_in_date": "2025-06-01",
+        "check_out_date": null
+      }
+    ]
+  }
+]
